@@ -1,0 +1,33 @@
+# Local state, cookies, secrets
+dev/.data/
+dev/.tmp*
+.env
+.env.*
+*.cookie
+*.key
+*.pem
+*.p12
+
+# Production seed and one-off verification artifacts
+dev/seed-prod.mjs
+dev/verify-*.mjs
+dev/probe-*.mjs
+dev/debug-*.mjs
+dev/fix-*.mjs
+
+# Qoder Sites descriptor
+*.qoder.site
+
+# Generated/runtime artifacts
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Private screenshots, logs, PDFs, research data
+dev-log/
+组员精读上传工具.zip
+upload-kit/*.zip
+paper_notes/
+文献PDF/

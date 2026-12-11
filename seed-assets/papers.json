@@ -1,0 +1,226 @@
+{
+ "rows": [
+  {
+   "cells": [
+    {
+     "type": "text",
+     "column": "id",
+     "value": "dbba2b1c-c860-4523-8fec-b92b9a063579"
+    },
+    {
+     "type": "text",
+     "column": "slug",
+     "value": "2017_Roberts_交叉验证策略"
+    },
+    {
+     "type": "text",
+     "column": "doi",
+     "value": "10.1111/ecog.02881"
+    },
+    {
+     "type": "text",
+     "column": "title",
+     "value": "含时空层级结构数据的交叉验证策略"
+    },
+    {
+     "type": "text",
+     "column": "title_en",
+     "value": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure"
+    },
+    {
+     "type": "text",
+     "column": "authors",
+     "value": "Roberts et al."
+    },
+    {
+     "type": "integer",
+     "column": "year",
+     "value": "2017"
+    },
+    {
+     "type": "text",
+     "column": "venue",
+     "value": "Ecography 40: 913–929"
+    },
+    {
+     "type": "text",
+     "column": "category",
+     "value": "评估、泛化与校准"
+    },
+    {
+     "type": "text",
+     "column": "tags",
+     "value": "数据划分,交叉验证,泄漏"
+    },
+    {
+     "type": "text",
+     "column": "topics",
+     "value": "BirdNET"
+    },
+    {
+     "type": "text",
+     "column": "metrics",
+     "value": "Ecography｜SJR 2.295，Q1｜h-index 169（Scimago 2025）"
+    },
+    {
+     "type": "text",
+     "column": "visibility",
+     "value": "public_demo"
+    },
+    {
+     "type": "text",
+     "column": "created_at",
+     "value": "2026-11-19T02:49:33.086Z"
+    }
+   ]
+  },
+  {
+   "cells": [
+    {
+     "type": "text",
+     "column": "id",
+     "value": "baae0ee1-b187-4920-a69a-2cd7a6ffe4d1"
+    },
+    {
+     "type": "text",
+     "column": "slug",
+     "value": "2025_Thompson_后处理框架"
+    },
+    {
+     "type": "text",
+     "column": "doi",
+     "value": "10.1111/ibi.13357"
+    },
+    {
+     "type": "text",
+     "column": "title",
+     "value": "BirdNET 识别精度与群落组成的后处理框架"
+    },
+    {
+     "type": "text",
+     "column": "title_en",
+     "value": "A post-processing framework for assessing BirdNET identification accuracy and community composition"
+    },
+    {
+     "type": "text",
+     "column": "authors",
+     "value": "Thompson, Ducey, Gunn & Rowe"
+    },
+    {
+     "type": "integer",
+     "column": "year",
+     "value": "2025"
+    },
+    {
+     "type": "text",
+     "column": "venue",
+     "value": "Ibis 167(2): 530–542"
+    },
+    {
+     "type": "text",
+     "column": "category",
+     "value": "评估、泛化与校准"
+    },
+    {
+     "type": "text",
+     "column": "tags",
+     "value": "BirdNET,阈值,后处理,GLMM"
+    },
+    {
+     "type": "text",
+     "column": "topics",
+     "value": "BirdNET"
+    },
+    {
+     "type": "text",
+     "column": "metrics",
+     "value": "JIF 2.9（2025 年度，JCR 2026-06 发布）｜JCR Q1 鸟类学 1/29｜中科院大类生物学 3 区／小类鸟类学 1 区"
+    },
+    {
+     "type": "text",
+     "column": "visibility",
+     "value": "public_demo"
+    },
+    {
+     "type": "text",
+     "column": "created_at",
+     "value": "2026-11-19T02:49:33.086Z"
+    }
+   ]
+  },
+  {
+   "cells": [
+    {
+     "type": "text",
+     "column": "id",
+     "value": "6617985f-713f-4cfc-9866-3096c4c64848"
+    },
+    {
+     "type": "text",
+     "column": "slug",
+     "value": "2026_Lapp_声学重捕"
+    },
+    {
+     "type": "text",
+     "column": "doi",
+     "value": "10.1038/s41592-026-03303-7"
+    },
+    {
+     "type": "text",
+     "column": "title",
+     "value": "鸟类歌曲自动个体识别实现多年声学重捕"
+    },
+    {
+     "type": "text",
+     "column": "title_en",
+     "value": "Automated individual identification of bird songs enables multi-year acoustic recapture"
+    },
+    {
+     "type": "text",
+     "column": "authors",
+     "value": "Lapp et al."
+    },
+    {
+     "type": "integer",
+     "column": "year",
+     "value": "2026"
+    },
+    {
+     "type": "text",
+     "column": "venue",
+     "value": "Nature Methods"
+    },
+    {
+     "type": "text",
+     "column": "category",
+     "value": "检测、分类与个体识别"
+    },
+    {
+     "type": "text",
+     "column": "tags",
+     "value": "个体识别,开放集,声学重捕"
+    },
+    {
+     "type": "text",
+     "column": "topics",
+     "value": ""
+    },
+    {
+     "type": "text",
+     "column": "metrics",
+     "value": "Nature Methods｜OpenAlex 近两年篇均被引 28.67｜h-index 507（官方 JIF 以 JCR 为准）"
+    },
+    {
+     "type": "text",
+     "column": "visibility",
+     "value": "public_demo"
+    },
+    {
+     "type": "text",
+     "column": "created_at",
+     "value": "2026-11-19T02:49:33.086Z"
+    }
+   ]
+  }
+ ]
+}

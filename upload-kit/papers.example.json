@@ -1,0 +1,17 @@
+{
+  "papers": [
+    {
+      "title": "示例：一篇论文的中文标题",
+      "category": "评估、泛化与校准",
+      "authors": "作者 et al.",
+      "year": 2025,
+      "venue": "期刊 卷(期): 页码",
+      "doi": "10.xxxx/xxxxx",
+      "coverage": "正文 12 页；附录未获取",
+      "docs": {
+        "explain": "C:/path/中文精读.html",
+        "bilingual": "C:/path/中英对照.html"
+      }
+    }
+  ]
+}
