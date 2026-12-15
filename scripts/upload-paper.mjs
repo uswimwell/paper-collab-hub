@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 组员/AI 通用精读上传器：登录 → 校验 → 幂等上传 → 线上回读验证。
 // 用法（单篇）：
-//   HUB_USER=liyonghao HUB_PASS=****** node scripts/upload-paper.mjs \
+//   HUB_USER=member-a HUB_PASS=****** node scripts/upload-paper.mjs \
 //     --explain "path/中文精读.html" --bilingual "path/中英对照.html" \
 //     --title "论文标题" --category "评估、泛化与校准" \
 //     [--authors "..."] [--year 2025] [--venue "..."] [--doi "..."] [--coverage "..."] \

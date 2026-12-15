@@ -20,7 +20,7 @@ HUB_KEY=hub_xxx node scripts/upload-paper.mjs --explain ... --title ... --catego
 ## 1. 单篇上传（推荐）
 ```bash
 cd 课题组文献协作库
-HUB_USER=liyonghao HUB_PASS=****** \
+HUB_USER=member-a HUB_PASS=****** \
 node scripts/upload-paper.mjs \
   --explain "out/2025_Thompson/中文精读.html" \
   --bilingual "out/2025_Thompson/中英对照.html" \
@@ -49,7 +49,7 @@ node scripts/upload-paper.mjs \
 }
 ```
 ```bash
-HUB_USER=liyonghao HUB_PASS=****** node scripts/upload-paper.mjs --manifest papers.json
+HUB_USER=member-a HUB_PASS=****** node scripts/upload-paper.mjs --manifest papers.json
 ```
 - 逐篇串行，单篇失败不影响后续；最终输出 `{ok, failed, results}`，失败条目保留错误原因，修好后可只重跑失败项。
 - 每篇都带独立幂等键；网络超时重试不会产生重复条目。
