@@ -41,6 +41,17 @@ node dev/server.mjs --reset
 
 本地预览使用 `dev/.data/`，已在 `.gitignore` 中排除，不能提交。
 
+## 接手人快速开始
+
+```bash
+git clone https://github.com/uswimwell/paper-collab-hub.git
+cd paper-collab-hub
+git checkout -b nas-deploy
+node --test test/check.mjs
+```
+
+先读 [DEPLOY-NAS.md](DEPLOY-NAS.md)。不要直接改 `main`；在 `nas-deploy` 分支上改，确认后再合并/推送。
+
 ## 成员上传
 
 ```bash
@@ -86,7 +97,7 @@ docs/                精读上传 SOP
 
 ## 交接注意
 
-1. 仓库建议先设为 **private**，再把对方加为 collaborator。
+1. 仓库当前为 **public**；如果后续要放入真实数据、数据库导出或密钥，请先改回 private。
 2. 不要在仓库里提交 `.env`、数据库密码、对象存储密钥、Qoder 账号信息。
 3. 部署到新域名后，必须修改：
    - `functions/http.mjs` 的 `PUBLIC_ORIGIN`
